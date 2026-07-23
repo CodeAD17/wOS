@@ -1,0 +1,946 @@
+{
+  "projects": [
+    {
+      "id": "wos-mvp",
+      "name": "wOS Product Shell",
+      "clientName": "WebOvens",
+      "currentPhase": "Phase 1: Foundation",
+      "status": "In Progress",
+      "startDate": "2026-07-01",
+      "health": {
+        "scopeClarity": 85,
+        "architectureHealth": 94,
+        "riskLevel": "Low",
+        "timelineConfidence": "On Track",
+        "deliveryReadiness": 91,
+        "pendingDecisions": 2,
+        "estCost": 18400,
+        "engineeringHours": 428
+      }
+    },
+    {
+      "id": "teamwork-therapy-7f9724",
+      "name": "teamwork therapy",
+      "clientName": "rakesh",
+      "currentPhase": "Phase 1: Discovery",
+      "status": "Discovery",
+      "startDate": "2026-07-09",
+      "health": {
+        "scopeClarity": 18,
+        "architectureHealth": 42,
+        "riskLevel": "Medium",
+        "timelineConfidence": "Needs Discovery",
+        "deliveryReadiness": 12,
+        "pendingDecisions": 3,
+        "estCost": 0,
+        "engineeringHours": 0
+      }
+    }
+  ],
+  "canvases": [
+    {
+      "id": "canvas-1",
+      "projectId": "wos-mvp",
+      "name": "Initial Scope",
+      "version": 1,
+      "isCurrent": true,
+      "createdAt": "2026-07-09T16:06:13.109Z",
+      "updatedAt": "2026-07-09T16:06:13.109Z"
+    },
+    {
+      "id": "canvas-7228a0e3",
+      "projectId": "teamwork-therapy-7f9724",
+      "name": "Initial Scope",
+      "version": 1,
+      "isCurrent": true,
+      "createdAt": "2026-07-09T20:01:40.665Z",
+      "updatedAt": "2026-07-09T20:01:40.665Z"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "node-1",
+      "projectId": "wos-mvp",
+      "type": "API",
+      "title": "API Gateway",
+      "positionX": 50,
+      "positionY": 160,
+      "width": 200,
+      "height": 110,
+      "complexity": "High Cplx",
+      "riskLevel": "Low",
+      "status": "Approved",
+      "icon": "api",
+      "createdAt": "2026-07-09T16:06:13.036Z",
+      "updatedAt": "2026-07-09T16:06:13.036Z"
+    },
+    {
+      "id": "node-2",
+      "projectId": "wos-mvp",
+      "type": "Authentication",
+      "title": "Identity Service",
+      "positionX": 450,
+      "positionY": 310,
+      "width": 300,
+      "height": 125,
+      "complexity": "Med Cplx",
+      "riskLevel": "Medium",
+      "status": "Risk: Latency",
+      "icon": "security",
+      "createdAt": "2026-07-09T16:06:13.036Z",
+      "updatedAt": "2026-07-09T16:06:13.036Z"
+    },
+    {
+      "id": "node-3",
+      "projectId": "wos-mvp",
+      "type": "Database",
+      "title": "Vector DB Cluster",
+      "positionX": 450,
+      "positionY": 460,
+      "width": 300,
+      "height": 125,
+      "complexity": "High Cplx",
+      "riskLevel": "Low",
+      "status": "Reviewed",
+      "icon": "database",
+      "createdAt": "2026-07-09T16:06:13.036Z",
+      "updatedAt": "2026-07-09T16:06:13.036Z"
+    },
+    {
+      "id": "node-3de3d833",
+      "projectId": "wos-mvp",
+      "type": "Security",
+      "title": "Rate Limiter",
+      "positionX": 850,
+      "positionY": 310,
+      "width": 250,
+      "height": 100,
+      "complexity": "Med Cplx",
+      "riskLevel": "Low",
+      "status": "Draft",
+      "icon": "security",
+      "createdAt": "2026-07-09T16:23:30.628Z",
+      "updatedAt": "2026-07-09T16:23:30.628Z"
+    },
+    {
+      "id": "node-c7302a1c",
+      "projectId": "wos-mvp",
+      "type": "Integration",
+      "title": "Read Replicas",
+      "positionX": 850,
+      "positionY": 460,
+      "width": 250,
+      "height": 100,
+      "complexity": "Med Cplx",
+      "riskLevel": "Low",
+      "status": "Draft",
+      "icon": "extension",
+      "createdAt": "2026-07-09T16:23:43.775Z",
+      "updatedAt": "2026-07-09T16:23:43.775Z"
+    },
+    {
+      "id": "node-7ff44c09",
+      "projectId": "wos-mvp",
+      "type": "Integration",
+      "title": "Read Replicas",
+      "positionX": 850,
+      "positionY": 460,
+      "width": 250,
+      "height": 100,
+      "complexity": "Med Cplx",
+      "riskLevel": "Low",
+      "status": "Draft",
+      "icon": "extension",
+      "createdAt": "2026-07-09T16:23:46.440Z",
+      "updatedAt": "2026-07-09T16:23:46.440Z"
+    },
+    {
+      "id": "node-edd1c902",
+      "projectId": "wos-mvp",
+      "type": "Integration",
+      "title": "Read Replicas",
+      "positionX": 850,
+      "positionY": 460,
+      "width": 250,
+      "height": 100,
+      "complexity": "Med Cplx",
+      "riskLevel": "Low",
+      "status": "Draft",
+      "icon": "extension",
+      "createdAt": "2026-07-09T16:23:50.229Z",
+      "updatedAt": "2026-07-09T16:23:50.229Z"
+    },
+    {
+      "id": "node-a29b8c5b",
+      "projectId": "wos-mvp",
+      "type": "Integration",
+      "title": "Read Replicas",
+      "positionX": 850,
+      "positionY": 460,
+      "width": 250,
+      "height": 100,
+      "complexity": "Med Cplx",
+      "riskLevel": "Low",
+      "status": "Draft",
+      "icon": "extension",
+      "createdAt": "2026-07-09T16:23:50.674Z",
+      "updatedAt": "2026-07-09T16:23:50.674Z"
+    },
+    {
+      "id": "node-5ff189c5",
+      "projectId": "wos-mvp",
+      "type": "Security",
+      "title": "Rate Limiter",
+      "positionX": 850,
+      "positionY": 310,
+      "width": 250,
+      "height": 100,
+      "complexity": "Med Cplx",
+      "riskLevel": "Low",
+      "status": "Draft",
+      "icon": "security",
+      "createdAt": "2026-07-09T16:23:52.257Z",
+      "updatedAt": "2026-07-09T16:23:52.257Z"
+    },
+    {
+      "id": "node-245f51c2",
+      "projectId": "wos-mvp",
+      "type": "Security",
+      "title": "Rate Limiter",
+      "positionX": 350,
+      "positionY": 160,
+      "width": 250,
+      "height": 100,
+      "complexity": "Med Cplx",
+      "riskLevel": "Low",
+      "status": "Draft",
+      "icon": "security",
+      "createdAt": "2026-07-09T16:23:55.473Z",
+      "updatedAt": "2026-07-09T16:23:55.473Z"
+    },
+    {
+      "id": "node-847e0c02",
+      "projectId": "wos-mvp",
+      "type": "API",
+      "title": "DLQ",
+      "positionX": 850,
+      "positionY": 310,
+      "width": 250,
+      "height": 100,
+      "complexity": "Med Cplx",
+      "riskLevel": "Low",
+      "status": "Draft",
+      "icon": "queue",
+      "createdAt": "2026-07-09T16:28:29.746Z",
+      "updatedAt": "2026-07-09T16:28:29.746Z"
+    },
+    {
+      "id": "node-73fcfdfe",
+      "projectId": "wos-mvp",
+      "type": "Security",
+      "title": "WAF Layer",
+      "positionX": 350,
+      "positionY": 160,
+      "width": 250,
+      "height": 100,
+      "complexity": "Med Cplx",
+      "riskLevel": "Low",
+      "status": "Draft",
+      "icon": "security",
+      "createdAt": "2026-07-09T16:28:41.164Z",
+      "updatedAt": "2026-07-09T16:28:41.164Z"
+    },
+    {
+      "id": "node-c09fd76d",
+      "projectId": "wos-mvp",
+      "type": "Integration",
+      "title": "CORS Config",
+      "positionX": 350,
+      "positionY": 160,
+      "width": 250,
+      "height": 100,
+      "complexity": "Med Cplx",
+      "riskLevel": "Low",
+      "status": "Draft",
+      "icon": "extension",
+      "createdAt": "2026-07-09T19:06:22.932Z",
+      "updatedAt": "2026-07-09T19:06:22.932Z"
+    },
+    {
+      "id": "node-94d2e334",
+      "projectId": "teamwork-therapy-7f9724",
+      "type": "Discovery",
+      "title": "Product Vision",
+      "description": "Capture the business goal, target user, launch scope, and success metric.",
+      "positionX": 80,
+      "positionY": 180,
+      "width": 260,
+      "height": 116,
+      "complexity": "Low Cplx",
+      "riskLevel": "Medium",
+      "status": "Draft",
+      "icon": "flag",
+      "createdAt": "2026-07-09T20:01:40.665Z",
+      "updatedAt": "2026-07-09T20:01:40.665Z"
+    },
+    {
+      "id": "node-4bcea60b",
+      "projectId": "teamwork-therapy-7f9724",
+      "type": "Integration",
+      "title": "Target Audience",
+      "positionX": 440,
+      "positionY": 180,
+      "width": 250,
+      "height": 100,
+      "complexity": "Med Cplx",
+      "riskLevel": "Low",
+      "status": "Draft",
+      "icon": "extension",
+      "createdAt": "2026-07-09T20:02:01.334Z",
+      "updatedAt": "2026-07-09T20:02:01.334Z"
+    },
+    {
+      "id": "node-2c3d259f",
+      "projectId": "wos-mvp",
+      "type": "Integration",
+      "title": "Owner",
+      "positionX": 974,
+      "positionY": 552,
+      "width": 250,
+      "height": 100,
+      "complexity": "Med Cplx",
+      "riskLevel": "Low",
+      "status": "Draft",
+      "icon": "extension",
+      "createdAt": "2026-07-12T23:12:59.316Z",
+      "updatedAt": "2026-07-12T23:12:59.316Z"
+    },
+    {
+      "id": "node-4e780d99",
+      "projectId": "wos-mvp",
+      "type": "Integration",
+      "title": "Acceptance Criteria",
+      "positionX": 974,
+      "positionY": 552,
+      "width": 250,
+      "height": 100,
+      "complexity": "Med Cplx",
+      "riskLevel": "Low",
+      "status": "Draft",
+      "icon": "extension",
+      "createdAt": "2026-07-12T23:13:04.235Z",
+      "updatedAt": "2026-07-12T23:13:04.235Z"
+    },
+    {
+      "id": "node-4992b703",
+      "projectId": "wos-mvp",
+      "type": "Integration",
+      "title": "Owner",
+      "positionX": 1010,
+      "positionY": 580,
+      "width": 250,
+      "height": 100,
+      "complexity": "Med Cplx",
+      "riskLevel": "Low",
+      "status": "Draft",
+      "icon": "extension",
+      "createdAt": "2026-07-16T22:43:10.186Z",
+      "updatedAt": "2026-07-16T22:43:10.186Z"
+    },
+    {
+      "id": "node-6d186c8b",
+      "projectId": "wos-mvp",
+      "type": "Integration",
+      "title": "Acceptance Criteria",
+      "positionX": 1010,
+      "positionY": 580,
+      "width": 250,
+      "height": 100,
+      "complexity": "Med Cplx",
+      "riskLevel": "Low",
+      "status": "Draft",
+      "icon": "extension",
+      "createdAt": "2026-07-16T22:43:11.235Z",
+      "updatedAt": "2026-07-16T22:43:11.235Z"
+    }
+  ],
+  "connections": [
+    {
+      "id": "conn-1",
+      "projectId": "wos-mvp",
+      "canvasId": "canvas-1",
+      "sourceNodeId": "node-1",
+      "targetNodeId": "node-2",
+      "type": "Depends on",
+      "label": "HTTPS",
+      "createdAt": "2026-07-09T16:06:13.036Z",
+      "updatedAt": "2026-07-09T16:06:13.036Z"
+    },
+    {
+      "id": "conn-2",
+      "projectId": "wos-mvp",
+      "canvasId": "canvas-1",
+      "sourceNodeId": "node-1",
+      "targetNodeId": "node-3",
+      "type": "Depends on",
+      "createdAt": "2026-07-09T16:06:13.036Z",
+      "updatedAt": "2026-07-09T16:06:13.036Z"
+    },
+    {
+      "id": "conn-ae21d473",
+      "projectId": "wos-mvp",
+      "canvasId": "canvas-1",
+      "sourceNodeId": "node-2",
+      "targetNodeId": "node-3de3d833",
+      "type": "Depends on",
+      "createdAt": "2026-07-09T16:23:30.630Z",
+      "updatedAt": "2026-07-09T16:23:30.630Z"
+    },
+    {
+      "id": "conn-d8557b16",
+      "projectId": "wos-mvp",
+      "canvasId": "canvas-1",
+      "sourceNodeId": "node-3",
+      "targetNodeId": "node-c7302a1c",
+      "type": "Depends on",
+      "createdAt": "2026-07-09T16:23:43.776Z",
+      "updatedAt": "2026-07-09T16:23:43.776Z"
+    },
+    {
+      "id": "conn-d8d56f4a",
+      "projectId": "wos-mvp",
+      "canvasId": "canvas-1",
+      "sourceNodeId": "node-3",
+      "targetNodeId": "node-7ff44c09",
+      "type": "Depends on",
+      "createdAt": "2026-07-09T16:23:46.441Z",
+      "updatedAt": "2026-07-09T16:23:46.441Z"
+    },
+    {
+      "id": "conn-39b71681",
+      "projectId": "wos-mvp",
+      "canvasId": "canvas-1",
+      "sourceNodeId": "node-3",
+      "targetNodeId": "node-edd1c902",
+      "type": "Depends on",
+      "createdAt": "2026-07-09T16:23:50.231Z",
+      "updatedAt": "2026-07-09T16:23:50.231Z"
+    },
+    {
+      "id": "conn-8a3d09f8",
+      "projectId": "wos-mvp",
+      "canvasId": "canvas-1",
+      "sourceNodeId": "node-3",
+      "targetNodeId": "node-a29b8c5b",
+      "type": "Depends on",
+      "createdAt": "2026-07-09T16:23:50.675Z",
+      "updatedAt": "2026-07-09T16:23:50.675Z"
+    },
+    {
+      "id": "conn-de87dc39",
+      "projectId": "wos-mvp",
+      "canvasId": "canvas-1",
+      "sourceNodeId": "node-2",
+      "targetNodeId": "node-5ff189c5",
+      "type": "Depends on",
+      "createdAt": "2026-07-09T16:23:52.258Z",
+      "updatedAt": "2026-07-09T16:23:52.258Z"
+    },
+    {
+      "id": "conn-6ba3b051",
+      "projectId": "wos-mvp",
+      "canvasId": "canvas-1",
+      "sourceNodeId": "node-1",
+      "targetNodeId": "node-245f51c2",
+      "type": "Depends on",
+      "createdAt": "2026-07-09T16:23:55.474Z",
+      "updatedAt": "2026-07-09T16:23:55.474Z"
+    },
+    {
+      "id": "conn-30967cc5",
+      "projectId": "wos-mvp",
+      "canvasId": "canvas-1",
+      "sourceNodeId": "node-2",
+      "targetNodeId": "node-847e0c02",
+      "type": "Depends on",
+      "createdAt": "2026-07-09T16:28:29.748Z",
+      "updatedAt": "2026-07-09T16:28:29.748Z"
+    },
+    {
+      "id": "conn-ec61985b",
+      "projectId": "wos-mvp",
+      "canvasId": "canvas-1",
+      "sourceNodeId": "node-1",
+      "targetNodeId": "node-73fcfdfe",
+      "type": "Depends on",
+      "createdAt": "2026-07-09T16:28:41.165Z",
+      "updatedAt": "2026-07-09T16:28:41.165Z"
+    },
+    {
+      "id": "conn-ee900d75",
+      "projectId": "wos-mvp",
+      "canvasId": "canvas-1",
+      "sourceNodeId": "node-1",
+      "targetNodeId": "node-c09fd76d",
+      "type": "Depends on",
+      "createdAt": "2026-07-09T19:06:22.935Z",
+      "updatedAt": "2026-07-09T19:06:22.935Z"
+    },
+    {
+      "id": "conn-4678c482",
+      "projectId": "teamwork-therapy-7f9724",
+      "canvasId": "canvas-7228a0e3",
+      "sourceNodeId": "node-94d2e334",
+      "targetNodeId": "node-4bcea60b",
+      "type": "Depends on",
+      "createdAt": "2026-07-09T20:02:01.336Z",
+      "updatedAt": "2026-07-09T20:02:01.336Z"
+    },
+    {
+      "id": "conn-a9f9afeb",
+      "projectId": "wos-mvp",
+      "canvasId": "canvas-1",
+      "sourceNodeId": "node-c09fd76d",
+      "targetNodeId": "node-847e0c02",
+      "type": "Depends on",
+      "createdAt": "2026-07-13T22:15:45.434Z",
+      "updatedAt": "2026-07-13T22:15:45.434Z"
+    },
+    {
+      "id": "conn-a1b4d2a9",
+      "projectId": "wos-mvp",
+      "canvasId": "canvas-1",
+      "sourceNodeId": "node-c09fd76d",
+      "targetNodeId": "node-847e0c02",
+      "type": "Depends on",
+      "createdAt": "2026-07-13T22:15:57.016Z",
+      "updatedAt": "2026-07-13T22:15:57.016Z"
+    },
+    {
+      "id": "conn-012fc1cd",
+      "projectId": "wos-mvp",
+      "canvasId": "canvas-1",
+      "sourceNodeId": "node-c09fd76d",
+      "targetNodeId": "node-2",
+      "type": "Depends on",
+      "createdAt": "2026-07-13T22:16:08.939Z",
+      "updatedAt": "2026-07-13T22:16:08.939Z"
+    }
+  ],
+  "metadata": {
+    "node-1": {
+      "name": "API Gateway",
+      "score": 96,
+      "role": "Role: Senior Software Architect",
+      "risks": "Potential DDoS vulnerability if rate limiters are bypassed. Ensure edge security rules are configured.",
+      "missingComponents": [],
+      "recommendedStep": "Configure WAF Edge Rules",
+      "costImpact": "+$45/mo",
+      "timelineImpact": "+1 Day",
+      "details": "Entry point for all microservices. Translates client protocols (REST/HTTP) to downstream formats, handling authentication, routing, and load balancing.",
+      "dependencies": [
+        "Identity Service",
+        "Vector DB Cluster"
+      ],
+      "businessReadiness": "95%"
+    },
+    "node-2": {
+      "name": "Identity Service",
+      "score": 94,
+      "role": "Role: Senior Software Architect",
+      "risks": "Latency spike detected in Identity Service during peak sync. Consider Redis caching layer.",
+      "missingComponents": [],
+      "recommendedStep": "Implement Caching Layer",
+      "costImpact": "+$120/mo",
+      "timelineImpact": "+2 Days",
+      "details": "Responsible for user authentication, OAuth2 token issuance, and authorization claims validation. Integrates with LDAP/Active Directory.",
+      "dependencies": [
+        "Redis Cluster",
+        "PostgreSQL Instance"
+      ],
+      "businessReadiness": "91%"
+    },
+    "node-3": {
+      "name": "Vector DB Cluster",
+      "score": 91,
+      "role": "Role: Senior Software Architect",
+      "risks": "Index rebuild operations can cause read timeouts. Recommend replication and backup policy.",
+      "missingComponents": [],
+      "recommendedStep": "Provision Replica Node",
+      "costImpact": "+$210/mo",
+      "timelineImpact": "+3 Days",
+      "details": "Stores high-dimensional embeddings generated by AI text models. Optimized for fast query retrieval under 15ms during search operations.",
+      "dependencies": [
+        "Embedding Service",
+        "Object Store"
+      ],
+      "businessReadiness": "88%"
+    },
+    "node-3de3d833": {
+      "name": "Rate Limiter",
+      "score": 100,
+      "role": "AI Architect",
+      "risks": "None identified.",
+      "missingComponents": [],
+      "recommendedStep": "Configure node parameters",
+      "costImpact": "+$0/mo",
+      "timelineImpact": "+0 Days",
+      "details": "Node added automatically by AI Copilot.",
+      "dependencies": [
+        "Identity Service"
+      ],
+      "businessReadiness": "Draft"
+    },
+    "node-c7302a1c": {
+      "name": "Read Replicas",
+      "score": 100,
+      "role": "AI Architect",
+      "risks": "None identified.",
+      "missingComponents": [],
+      "recommendedStep": "Configure node parameters",
+      "costImpact": "+$0/mo",
+      "timelineImpact": "+0 Days",
+      "details": "Node added automatically by AI Copilot.",
+      "dependencies": [
+        "Vector DB Cluster"
+      ],
+      "businessReadiness": "Draft"
+    },
+    "node-7ff44c09": {
+      "name": "Read Replicas",
+      "score": 100,
+      "role": "AI Architect",
+      "risks": "None identified.",
+      "missingComponents": [],
+      "recommendedStep": "Configure node parameters",
+      "costImpact": "+$0/mo",
+      "timelineImpact": "+0 Days",
+      "details": "Node added automatically by AI Copilot.",
+      "dependencies": [
+        "Vector DB Cluster"
+      ],
+      "businessReadiness": "Draft"
+    },
+    "node-edd1c902": {
+      "name": "Read Replicas",
+      "score": 100,
+      "role": "AI Architect",
+      "risks": "None identified.",
+      "missingComponents": [],
+      "recommendedStep": "Configure node parameters",
+      "costImpact": "+$0/mo",
+      "timelineImpact": "+0 Days",
+      "details": "Node added automatically by AI Copilot.",
+      "dependencies": [
+        "Vector DB Cluster"
+      ],
+      "businessReadiness": "Draft"
+    },
+    "node-a29b8c5b": {
+      "name": "Read Replicas",
+      "score": 100,
+      "role": "AI Architect",
+      "risks": "None identified.",
+      "missingComponents": [],
+      "recommendedStep": "Configure node parameters",
+      "costImpact": "+$0/mo",
+      "timelineImpact": "+0 Days",
+      "details": "Node added automatically by AI Copilot.",
+      "dependencies": [
+        "Vector DB Cluster"
+      ],
+      "businessReadiness": "Draft"
+    },
+    "node-5ff189c5": {
+      "name": "Rate Limiter",
+      "score": 100,
+      "role": "AI Architect",
+      "risks": "None identified.",
+      "missingComponents": [],
+      "recommendedStep": "Configure node parameters",
+      "costImpact": "+$0/mo",
+      "timelineImpact": "+0 Days",
+      "details": "Node added automatically by AI Copilot.",
+      "dependencies": [
+        "Identity Service"
+      ],
+      "businessReadiness": "Draft"
+    },
+    "node-245f51c2": {
+      "name": "Rate Limiter",
+      "score": 100,
+      "role": "AI Architect",
+      "risks": "None identified.",
+      "missingComponents": [],
+      "recommendedStep": "Configure node parameters",
+      "costImpact": "+$0/mo",
+      "timelineImpact": "+0 Days",
+      "details": "Node added automatically by AI Copilot.",
+      "dependencies": [
+        "API Gateway"
+      ],
+      "businessReadiness": "Draft"
+    },
+    "node-847e0c02": {
+      "name": "DLQ",
+      "score": 100,
+      "role": "AI Architect",
+      "risks": "None identified.",
+      "missingComponents": [],
+      "recommendedStep": "Configure node parameters",
+      "costImpact": "+$0/mo",
+      "timelineImpact": "+0 Days",
+      "details": "Node added automatically by AI Copilot.",
+      "dependencies": [
+        "Identity Service"
+      ],
+      "businessReadiness": "Draft"
+    },
+    "node-73fcfdfe": {
+      "name": "WAF Layer",
+      "score": 100,
+      "role": "AI Architect",
+      "risks": "None identified.",
+      "missingComponents": [],
+      "recommendedStep": "Configure node parameters",
+      "costImpact": "+$0/mo",
+      "timelineImpact": "+0 Days",
+      "details": "Node added automatically by AI Copilot.",
+      "dependencies": [
+        "API Gateway"
+      ],
+      "businessReadiness": "Draft"
+    },
+    "node-c09fd76d": {
+      "name": "CORS Config",
+      "score": 100,
+      "role": "AI Architect",
+      "risks": "None identified.",
+      "missingComponents": [],
+      "recommendedStep": "Configure node parameters",
+      "costImpact": "+$0/mo",
+      "timelineImpact": "+0 Days",
+      "details": "Node added automatically by AI Copilot.",
+      "dependencies": [
+        "API Gateway"
+      ],
+      "businessReadiness": "Draft"
+    },
+    "node-94d2e334": {
+      "name": "Product Vision",
+      "score": 38,
+      "role": "Discovery Anchor",
+      "risks": "Project scope is not validated yet. Complete discovery before proposal generation.",
+      "missingComponents": [
+        "Launch Scope",
+        "Success Metric"
+      ],
+      "recommendedStep": "Complete Discovery Intake",
+      "costImpact": "TBD",
+      "timelineImpact": "TBD",
+      "details": "Initial node created so every new project starts with a visible scope anchor.",
+      "dependencies": [],
+      "businessReadiness": "18%"
+    },
+    "node-4bcea60b": {
+      "name": "Target Audience",
+      "score": 100,
+      "role": "AI Architect",
+      "risks": "None identified.",
+      "missingComponents": [],
+      "recommendedStep": "Configure node parameters",
+      "costImpact": "+$0/mo",
+      "timelineImpact": "+0 Days",
+      "details": "Node added automatically by AI Copilot.",
+      "dependencies": [
+        "Product Vision"
+      ],
+      "businessReadiness": "Draft"
+    },
+    "node-2c3d259f": {
+      "name": "Owner",
+      "score": 100,
+      "role": "AI Architect",
+      "risks": "None identified.",
+      "missingComponents": [],
+      "recommendedStep": "Configure node parameters",
+      "costImpact": "+$0/mo",
+      "timelineImpact": "+0 Days",
+      "details": "Node added automatically by AI Copilot.",
+      "dependencies": [
+        "New Requirement"
+      ],
+      "businessReadiness": "Draft"
+    },
+    "node-4e780d99": {
+      "name": "Acceptance Criteria",
+      "score": 100,
+      "role": "AI Architect",
+      "risks": "None identified.",
+      "missingComponents": [],
+      "recommendedStep": "Configure node parameters",
+      "costImpact": "+$0/mo",
+      "timelineImpact": "+0 Days",
+      "details": "Node added automatically by AI Copilot.",
+      "dependencies": [
+        "New Requirement"
+      ],
+      "businessReadiness": "Draft"
+    },
+    "node-4992b703": {
+      "name": "Owner",
+      "score": 100,
+      "role": "AI Architect",
+      "risks": "None identified.",
+      "missingComponents": [],
+      "recommendedStep": "Configure node parameters",
+      "costImpact": "+$0/mo",
+      "timelineImpact": "+0 Days",
+      "details": "Node added automatically by AI Copilot.",
+      "dependencies": [
+        "New Requirement"
+      ],
+      "businessReadiness": "Draft"
+    },
+    "node-6d186c8b": {
+      "name": "Acceptance Criteria",
+      "score": 100,
+      "role": "AI Architect",
+      "risks": "None identified.",
+      "missingComponents": [],
+      "recommendedStep": "Configure node parameters",
+      "costImpact": "+$0/mo",
+      "timelineImpact": "+0 Days",
+      "details": "Node added automatically by AI Copilot.",
+      "dependencies": [
+        "New Requirement"
+      ],
+      "businessReadiness": "Draft"
+    }
+  },
+  "aiRecommendations": [
+    {
+      "id": "rec-bdd3cd58",
+      "projectId": "wos-mvp",
+      "type": "Architecture Improvement",
+      "title": "Added DLQ",
+      "summary": "Automatically resolved missing component by adding a new API node.",
+      "reasoning": "The Identity Service requires a DLQ to maintain architecture health.",
+      "confidence": 95,
+      "impact": "Medium",
+      "status": "Accepted",
+      "createdAt": "2026-07-09T16:28:29.752Z",
+      "updatedAt": "2026-07-16T23:08:35.318Z"
+    },
+    {
+      "id": "rec-16ea3973",
+      "projectId": "wos-mvp",
+      "type": "Architecture Improvement",
+      "title": "Added Backup Policy",
+      "summary": "Automatically resolved missing component by adding a new Integration node.",
+      "reasoning": "The Vector DB Cluster requires a Backup Policy to maintain architecture health.",
+      "confidence": 95,
+      "impact": "Medium",
+      "status": "Accepted",
+      "createdAt": "2026-07-09T16:28:34.911Z",
+      "updatedAt": "2026-07-16T23:08:36.845Z"
+    },
+    {
+      "id": "rec-15b74ba4",
+      "projectId": "wos-mvp",
+      "type": "Architecture Improvement",
+      "title": "Added WAF Layer",
+      "summary": "Automatically resolved missing component by adding a new Security node.",
+      "reasoning": "The API Gateway requires a WAF Layer to maintain architecture health.",
+      "confidence": 95,
+      "impact": "Medium",
+      "status": "Accepted",
+      "createdAt": "2026-07-09T16:28:41.169Z",
+      "updatedAt": "2026-07-12T23:03:01.043Z"
+    },
+    {
+      "id": "rec-d5f67661",
+      "projectId": "wos-mvp",
+      "type": "Architecture Improvement",
+      "title": "Added CORS Config",
+      "summary": "Automatically resolved missing component by adding a new Integration node.",
+      "reasoning": "The API Gateway requires a CORS Config to maintain architecture health.",
+      "confidence": 95,
+      "impact": "Medium",
+      "status": "Accepted",
+      "createdAt": "2026-07-09T19:06:22.939Z",
+      "updatedAt": "2026-07-12T23:03:01.964Z"
+    },
+    {
+      "id": "rec-7f0cdf59",
+      "projectId": "teamwork-therapy-7f9724",
+      "type": "Architecture Improvement",
+      "title": "Added Target Audience",
+      "summary": "Automatically resolved missing component by adding a new Integration node.",
+      "reasoning": "The Product Vision requires a Target Audience to maintain architecture health.",
+      "confidence": 95,
+      "impact": "Medium",
+      "status": "Accepted",
+      "createdAt": "2026-07-09T20:02:01.341Z",
+      "updatedAt": "2026-07-09T20:02:01.341Z"
+    },
+    {
+      "id": "rec-eeca7d45",
+      "projectId": "wos-mvp",
+      "type": "Architecture Improvement",
+      "title": "Added Owner",
+      "summary": "Automatically resolved missing component by adding a new Integration node.",
+      "reasoning": "The New Requirement requires a Owner to maintain architecture health.",
+      "confidence": 95,
+      "impact": "Medium",
+      "status": "Accepted",
+      "createdAt": "2026-07-12T23:12:59.323Z",
+      "updatedAt": "2026-07-12T23:12:59.323Z"
+    },
+    {
+      "id": "rec-94d5ca3d",
+      "projectId": "wos-mvp",
+      "type": "Architecture Improvement",
+      "title": "Added Acceptance Criteria",
+      "summary": "Automatically resolved missing component by adding a new Integration node.",
+      "reasoning": "The New Requirement requires a Acceptance Criteria to maintain architecture health.",
+      "confidence": 95,
+      "impact": "Medium",
+      "status": "Accepted",
+      "createdAt": "2026-07-12T23:13:04.242Z",
+      "updatedAt": "2026-07-12T23:13:04.242Z"
+    },
+    {
+      "id": "rec-46a19d55",
+      "projectId": "wos-mvp",
+      "type": "Architecture Improvement",
+      "title": "Added Owner",
+      "summary": "Automatically resolved missing component by adding a new Integration node.",
+      "reasoning": "The New Requirement requires a Owner to maintain architecture health.",
+      "confidence": 95,
+      "impact": "Medium",
+      "status": "Accepted",
+      "createdAt": "2026-07-16T22:43:10.193Z",
+      "updatedAt": "2026-07-16T22:43:10.193Z"
+    },
+    {
+      "id": "rec-6dbf26b6",
+      "projectId": "wos-mvp",
+      "type": "Architecture Improvement",
+      "title": "Added Acceptance Criteria",
+      "summary": "Automatically resolved missing component by adding a new Integration node.",
+      "reasoning": "The New Requirement requires a Acceptance Criteria to maintain architecture health.",
+      "confidence": 95,
+      "impact": "Medium",
+      "status": "Accepted",
+      "createdAt": "2026-07-16T22:43:11.241Z",
+      "updatedAt": "2026-07-16T22:43:11.241Z"
+    }
+  ],
+  "integrationConnections": [],
+  "integrationEvents": [],
+  "aiMemoryRecords": [],
+  "decisions": [],
+  "tasks": [],
+  "requirements": []
+}
